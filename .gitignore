@@ -1,0 +1,48 @@
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# =========================
+# Maven
+# =========================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+# =========================
+# Gradle
+# =========================
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# =========================
+# Logs
+# =========================
+*.log
+*.log.*
+logs/
+log/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Docker
+# =========================
+# Docker-compose override (local dev configs)
+docker-compose.override.yml
+# Archivos de build temporales
+**/tmp/
+**/.dockerignore
+# Si construyes imágenes con context extra:
+**/build/
+**/dist/
